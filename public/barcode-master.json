@@ -1,0 +1,11 @@
+{
+  "version": "sample-1",
+  "description": "サンプルのバーコードマスタ。コードは店内用の2始まり（実在商品ではありません）。実運用時は差し替えてください。",
+  "items": [
+    { "code": "2000000000015", "productName": "【サンプル】灯油 18L ポリ缶", "capacity": 18, "unit": "L", "materialId": "c4-p2-n" },
+    { "code": "2000000000022", "productName": "【サンプル】ガソリン携行缶 20L", "capacity": 20, "unit": "L", "materialId": "c4-p1-n" },
+    { "code": "2000000000039", "productName": "【サンプル】エタノール 500mL", "capacity": 500, "unit": "mL", "materialId": "c4-alcohol" },
+    { "code": "2000000000046", "productName": "【サンプル】アセトン 1L", "capacity": 1, "unit": "L", "materialId": "c4-p1-w" },
+    { "code": "2000000000053", "productName": "【サンプル】ギヤー油 4L", "capacity": 4, "unit": "L", "materialId": "c4-p4" }
+  ]
+}
