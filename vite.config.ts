@@ -8,6 +8,8 @@ import pkg from './package.json' with { type: 'json' };
 const useHttps = process.env.HTTPS === '1';
 
 export default defineConfig({
+  // GitHub Pages（https://<ユーザー名>.github.io/fifth-app/）で公開するためのパス
+  base: '/fifth-app/',
   define: { __APP_VERSION__: JSON.stringify(pkg.version) },
   plugins: [
     react(),
@@ -21,8 +23,8 @@ export default defineConfig({
         short_name: '指定数量計算',
         description: '消防法危険物（第1類〜第6類）の指定数量・倍数を現場で計算・集計するツール',
         lang: 'ja',
-        start_url: '/',
-        scope: '/',
+        start_url: '/fifth-app/',
+        scope: '/fifth-app/',
         display: 'standalone',
         orientation: 'portrait',
         background_color: '#f4f5f7',
